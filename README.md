@@ -1,11 +1,11 @@
 <!--
-  SETUP: replace every USERNAME with your GitHub username,
-  and every YOUR-...-LINK with your real links.
+  SETUP: upload banner.svg and banner-footer.svg to the repo root, next to this file.
+  Replace every YOUR-...-LINK with your real links.
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=6,11,20&text=Harsh&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Video%20Editor%20%26%20Motion%20Designer&descSize=20&descAlignY=58" alt="Harsh banner" />
+<img src="banner.svg" alt="Harsh banner" width="100%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Freelance+Video+Editor;Premiere+Pro+%7C+After+Effects;Learning+to+code+in+C;Turning+raw+footage+into+stories" alt="Typing SVG" /></a>
 
@@ -24,8 +24,8 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=USERNAME&label=Visitors&color=7c3aed&style=flat" alt="Visitors" />
-<img src="https://img.shields.io/github/followers/USERNAME?label=Followers&style=flat&color=7c3aed&logo=github" alt="Followers" />
+<img src="https://komarev.com/ghpvc/?username=harshbangar2406&label=Visitors&color=7c3aed&style=flat" alt="Visitors" />
+<img src="https://img.shields.io/github/followers/harshbangar2406?label=Followers&style=flat&color=7c3aed&logo=github" alt="Followers" />
 
 </div>
 
@@ -98,9 +98,9 @@ I'm a freelance video editor who also loves building things with code. I cut vid
 
 <br/>
 
-- **[CLearn](https://github.com/USERNAME/CLearn)** – a structured study app for learning C programming
-- **[DailyEdit](https://github.com/USERNAME/DailyEdit)** – a personal "life OS" that brings Google Drive, Gmail and habit tracking into one place
-- **[Rot Check](https://github.com/USERNAME/Rot-Check)** – a viral meme app that generates your "brain rot" score
+- **[CLearn](https://github.com/harshbangar2406/CLearn)** – a structured study app for learning C programming
+- **[DailyEdit](https://github.com/harshbangar2406/DailyEdit)** – a personal "life OS" that brings Google Drive, Gmail and habit tracking into one place
+- **[Rot Check](https://github.com/harshbangar2406/Rot-Check)** – a viral meme app that generates your "brain rot" score
 
 </details>
 
@@ -110,7 +110,7 @@ I'm a freelance video editor who also loves building things with code. I cut vid
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=harshbangar2406&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
 
 </div>
 
@@ -124,4 +124,4 @@ Got a video that needs editing or a project to build? Reach out through any of t
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=6,11,20&section=footer" alt="footer" width="100%" />
+<img src="banner-footer.svg" alt="footer" width="100%" />
